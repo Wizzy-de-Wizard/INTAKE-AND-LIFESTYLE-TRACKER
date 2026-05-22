@@ -1,0 +1,8 @@
+{
+  "name": "Intake and Lifestyle Tracker",
+  "description": "Track your daily intake of water, carbonated drinks, sugar, alcohol, and smoking. Set custom reminders, analyze patterns, and receive healthy lifestyle guidelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
